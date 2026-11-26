@@ -1,0 +1,22 @@
+# Products and catalog
+The Products page lists active IndiaShop catalog items. Product cards show the product name, category, description, current price, and available stock. Product recommendations must be limited to active items in the current catalog. The catalog does not include specifications that are not shown on the product card.
+
+# Cart
+Open Products and choose Add to Cart to add an available product. Open Cart to change item quantities or remove items. The cart prevents quantities greater than the available stock.
+
+# Checkout and placing an order
+Open Cart and choose Checkout to review items and the total, then choose Place Order. Customers must be signed in to complete checkout. Checkout currently shows free shipping. A successful order is created with processing status. The checkout page does not collect a delivery address or offer a payment method.
+
+# Orders and order status
+Open My Orders and select an order to see its current status, order date, items, quantities, total, category, and recorded delivery date. The app records a delivery date only when one is available; it does not calculate or display an estimated delivery date or courier tracking number. For a new order whose status is processing, the delivery date is pending.
+Admins can review products ordered in the Admin Dashboard under Ordered Products and update delivery status to processing, shipped, out for delivery, or delivered.
+The order record does not store payment-method details. The app does not have a self-service order-cancellation control; a customer can ask support to review a cancellation request.
+
+# Delivery address changes
+The current application has no control to edit or change a delivery address after an order is placed. Customers should open a support ticket for the order. The assistant can send a verified address-change request to human support, but this does not itself change the address.
+
+# Support tickets
+Open Tickets and choose Create Ticket. A customer can optionally link an order; a refund ticket requires an order to be selected. Open the ticket to continue the support conversation and view replies.
+
+# Sign in and registration
+Use Login with the email address and password on the account. Customers without an account can choose Sign Up and register with a name, email, and password. Registration requires a password of at least six characters. The application does not currently offer a self-service password reset page.
